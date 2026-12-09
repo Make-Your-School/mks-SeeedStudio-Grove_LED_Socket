@@ -1,12 +1,10 @@
-// Beispiel um eine LED blitzen zu lassen.
+// minimal Beispiel um eine LED blinken zu lassen.
 // für eine Anleitung schaue in die readme.md Datei.
 
 // Pin, an dem die LED angeschlossen ist
 const int ledPin = 2;
-// Dauer eines Blitzes und der kurzen Pause (in Millisekunden)
-const int blitzDauer = 100;
-// lange Pause nach den zwei Blitzen (in Millisekunden)
-const int pausenDauer = 700;
+// so lange ist die LED an und aus (in Millisekunden)
+const int wartezeit = 500;
 
 void setup() {
     delay(500);
@@ -18,21 +16,17 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_LED_blitzen.ino");
+    Serial.println("LED_Sockel-minimal.ino");
 
     // die LED ist ein Ausgang
     pinMode(ledPin, OUTPUT);
 }
 
 void loop() {
-    // erster Blitz
+    // schalte die LED an
     digitalWrite(ledPin, HIGH);
-    delay(blitzDauer);
+    delay(wartezeit);
+    // schalte die LED aus
     digitalWrite(ledPin, LOW);
-    delay(blitzDauer);
-    // zweiter Blitz
-    digitalWrite(ledPin, HIGH);
-    delay(blitzDauer);
-    digitalWrite(ledPin, LOW);
-    delay(pausenDauer);
+    delay(wartezeit);
 }
