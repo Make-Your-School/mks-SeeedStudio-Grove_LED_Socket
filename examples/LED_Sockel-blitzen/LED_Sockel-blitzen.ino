@@ -1,5 +1,6 @@
 // Beispiel um eine LED blitzen zu lassen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_LED_Socket
 
 // Pin, an dem die LED angeschlossen ist
 const int ledPin = 2;
